@@ -1,3 +1,5 @@
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=Anton&color=ffffff&size=35&center=true&vCenter=true&width=1000&lines=[=++Welcome,+To+My+Profile!++=])](https://git.io/typing-svg)
+
 # Hi! 👋, Im Kauã Borges
 
 🛸 **Computer Engineering Student | IT Intern | Aspiring Software Developer**
