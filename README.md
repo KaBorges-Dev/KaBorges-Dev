@@ -19,9 +19,12 @@ I've also completed a Santander course in Cybersecurity, expanding my knowledge 
   <a href="https://github.com/KaBorges-Dev">
     <img src="https://img.shields.io/badge/GitHub-KaBorges--Dev-181717?style=for-the-badge&logo=github" />
   </a>
+<p align="left">
   <a href="https://instagram.com/kauax145">
     <img src="https://img.shields.io/badge/Instagram-@kauax145-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
+</p>
+<p align="left">
   <a href="https://www.linkedin.com/in/kaua-borges/">
     <img src="https://img.shields.io/badge/LinkedIn-Kauã_Borges-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
