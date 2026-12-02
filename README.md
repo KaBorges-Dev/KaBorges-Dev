@@ -26,7 +26,7 @@ I've also completed a Santander course in Cybersecurity, expanding my knowledge 
 </p>
 <p align="left">
   <a href="https://www.linkedin.com/in/kaua-borges/">
-    <img src="https://img.shields.io/badge/LinkedIn-Kauã_Borges-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://www.linkedin.com/in/kaua-borges-4192313b9/" />
   </a>
 </p>
 
