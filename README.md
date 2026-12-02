@@ -64,15 +64,6 @@ I've also completed a Santander course in Cybersecurity, expanding my knowledge 
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=KaBorges-Dev&show_icons=true&theme=tokyonight&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KaBorges-Dev&layout=compact&theme=tokyonight" />
-</p>
-
----
-
 ## 🖋️Philosophy
 
 > _"Technology is not just about writing code, but about turning ideas into solutions and challenges into opportunities."_
