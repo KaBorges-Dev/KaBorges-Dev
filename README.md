@@ -60,7 +60,7 @@ I've also completed a Santander course in Cybersecurity, expanding my knowledge 
 ![JavaScript](https://img.shields.io/badge/JavaScript-FFD43B?style=for-the-badge&logo=javascript&logoColor=000)
 
 
-### Backend
+
 
 ---
 
